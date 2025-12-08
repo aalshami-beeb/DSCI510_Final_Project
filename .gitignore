@@ -1,0 +1,36 @@
+# Python cache files (don't need these)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files (auto-created on Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Virtual environment folders (not part of the project)
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment file (contains keys, should not be uploaded)
+.env
+
+# Data folders must stay empty for the final submission
+data/
+data/*
+Output/
+Output/*
+
+# Log and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# VS Code and PyCharm folders
+.vscode/
+.idea/
